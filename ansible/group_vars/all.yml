@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/zenonra/devops-10-ci-app"
+app_tag: "d7e887011bef38a35943920b51680504d350f36f"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
